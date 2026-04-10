@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h2 align="center">Student Registration Form</h2>
+    <form action="#" method="post" autocomplete="on">
+        <br>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <br>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" name="name">
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <br>
+        <br>
+        <label for="pw">Password:</label>
+        <input type="password" name="pwd" id="pw" required>
+        <br>
+        <br>
+        <label for="ph">Phone:</label>
+        <input type="tel" id="ph" name="ph" placeholder="10 digit number">
+        <br>
+        <br>
+        <label for="web">Website:</label>
+        <input type="url" id="web" name="web" placeholder="https://example.com">
+        <br>
+        <br>
+        <label for="course">Search Course:</label>
+        <input type="search" id="course" name="course" placeholder="Search....">
+        <br>
+        </fieldset>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Other Details</legend>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+        <br>
+        <br>
+        <label for="date">Date of Birth:</label>
+        <input type="date" id="date" name="date">
+        <br>
+        <br>
+        <label for="time">Prefferred Time:</label>
+        <input type="time" id="time" name="time">
+        <br>
+        <br>
+        <label for="meet">Meeting Date & Time:</label>
+        <input type="datetime-local" id="meet" name="meet">
+        <br>
+        <br>
+        <label>Gender:</label>
+        <label><input type="radio" name="opt" value="male">Male</label>
+        <label><input type="radio" name="opt" value="female">Female</label>
+        <br>
+        <br>
+        <label>Hobbies:</label>
+        <label><input type="checkbox" name="opt1" value="male">Reading</label>
+        <label><input type="checkbox" name="opt2" value="female">Sports</label>
+        <br>
+        <br>
+        <label>Favorite Colour:</label>
+        <input type="color">
+        <br>
+        <br>
+        <label>Skill Level:</label>
+        <input type="range" min="1" max="5" value="0">
+        <br>
+        <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Selection</legend>
+        <label for="tech">Course:</label>
+        <select name="tech" id="tech">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">Javascript</option>
+
+        </select>
+        <br>
+        <br>
+        <label>City:</label>
+        <input type="text">
+        <br>
+        <br>
+        <label>Upload Photo:</label>
+        <input type="file" accept=".jpg, .png, .pdf, .jpeg">
+        <br>
+        <br>
+        </fieldset>
+        <br>
+        <label for="comments">Commments:</label>
+        <textarea id="comments" rows="5" cols="40" name="comments" placeholder="Comments"></textarea>
+        <br>
+        <br>
+        <input type="submit">&nbsp; &nbsp; &nbsp; &nbsp;
+        <button type="reset">Cancel</button>&nbsp; &nbsp; &nbsp; &nbsp;
+        <button type="disabled">Disabled</buttton>
+        <br>
+        <br>    
+</form>
+    
+</body>
+</html>
+    
